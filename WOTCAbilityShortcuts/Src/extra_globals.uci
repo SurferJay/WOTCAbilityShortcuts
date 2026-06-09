@@ -1,0 +1,6 @@
+`define CAPS(VarName) class'UIUtilities_Text'.static.CapsCheckForGermanScharfesS(`VarName)
+`define YELLOW(VarName) class'UIUtilities_Text'.static.GetColoredText(`VarName, eUIState_Warning)
+`define BEIGE(VarName) class'UIUtilities_Text'.static.GetColoredText(`VarName, eUIState_Header)
+`define GREEN(VarName) class'UIUtilities_Text'.static.GetColoredText(`VarName, eUIState_Good)
+
+`define Utils class'Utils'.static

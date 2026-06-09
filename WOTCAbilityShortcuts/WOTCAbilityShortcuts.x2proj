@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Default" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Guid>f3352a46-9d80-4a50-aed0-cd378e016f31</Guid>
+    <Name>WOTCAbilityShortcuts</Name>
+    <Description>Description of My XCOM 2 Mod.</Description>
+    <SteamPublishID>0</SteamPublishID>
+    <AssemblyName>WOTCAbilityShortcuts</AssemblyName>
+    <RootNamespace>WOTCAbilityShortcuts</RootNamespace>
+    <ProjectGuid>{480d946c-d419-4c67-82b8-35f78a2ceb67}</ProjectGuid>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="Config\" />
+    <Folder Include="Config\Base\" />
+    <Folder Include="Localization\" />
+    <Folder Include="Src\" />
+    <Folder Include="Content\" />
+    <Folder Include="ContentForCook\" />
+    <Folder Include="Src\WOTCAbilityShortcuts\" />
+    <Folder Include="Src\WOTCAbilityShortcuts\Classes\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Config\XComAbilityShortcuts.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="ReadMe.txt" />
+    <Content Include="ModPreview.jpg" />
+    <Content Include="ContentOptions.json" />
+    <Content Include="Config\Base\XComEditor.ini" />
+    <Content Include="Config\Base\XComEngine.ini" />
+    <Content Include="Config\Base\XComGame.ini" />
+    <Content Include="Localization\XComGame.int" />
+    <Content Include="Localization\WOTCAbilityShortcuts.int" />
+    <Content Include="Src\extra_globals.uci" />
+    <Content Include="Src\WOTCAbilityShortcuts\Classes\ASSJ_HoverTextManager.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTCAbilityShortcuts\Classes\ASSJ_ShortcutContainer.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTCAbilityShortcuts\Classes\ASSJ_ShortcutContainerManager.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTCAbilityShortcuts\Classes\ASSJ_TacticalInputManager.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTCAbilityShortcuts\Classes\ASSJ_UISL_TacticalHUD.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTCAbilityShortcuts\Classes\Utils.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTCAbilityShortcuts\Classes\X2DLCInfo_WOTCAbilityShortcuts.uc" />
+    <Content Include="Src\WOTCAbilityShortcuts\Classes\XComGameState_ASSJ_Toggle.uc">
+      <SubType>Content</SubType>
+    </Content>
+  </ItemGroup>
+  <PropertyGroup>
+    <SolutionRoot>$(MSBuildProjectDirectory)\..\</SolutionRoot>
+    <ScriptsDir>$(SolutionRoot).scripts\\</ScriptsDir>
+    <BuildCommonRoot>$(ScriptsDir)X2ModBuildCommon\</BuildCommonRoot>
+  </PropertyGroup>
+  <Import Project="$(BuildCommonRoot)XCOM2.targets" />
+</Project>
